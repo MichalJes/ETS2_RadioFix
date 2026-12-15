@@ -1,6 +1,6 @@
 # Validation Report
 
-**Live:** 1232  |  **Dead:** 206
+**Live:** 1239  |  **Dead:** 201
 
 ## Dead streams
 
@@ -15,17 +15,15 @@
 | 99.9 Virgin Radio | http://15693.live.streamtheworld.com/CKFMFM.mp3 | Canada |
 | 94.5 Virgin Radio | https://19813.live.streamtheworld.com/CFBTFM.mp3 | Canada |
 | 93.9 Virgin Radio | https://24273.live.streamtheworld.com/CIDRFM.mp3 | Canada |
-| Rock 101 | https://live.leanstream.co/CFMIFM-MP3-2 | Canada |
-| 99.3 CFOX | https://live.leanstream.co/CFOXFM-MP3 | Canada |
 | Mix97FM | https://panel.radiocast.net/listen/mix97fm/radio.mp3 | Canada |
-| 100 BEST IBIZA DEEP HOUSE | https://stream.zeno.fm/lwv6zqgtv1dtv | Canada |
 | Radio Beethoven | https://unlimited11-cl.dps.live/beethovenfm/aac/icecast.audio | Chile |
 | Radio Disney (Chile) | https://24503.live.streamtheworld.com/DISNEY_CHI_SA_SC | Chile |
 | Duna FM | http://node-26.zeno.fm/ev677z1hxtzuv?rj-ttl=5&rj-tok=AAABcTiAfZUA2kJJc-_DRIDQKQ | Chile |
 | Universidad de Chile | https://streamuchile.teslati.com/liveruch | Chile |
-| 891线上音乐台 高清 | https://live.fm891.net/192k.aac | China |
+| 国际新闻 | https://lhttp.qtfm.cn/live/20500172/64k.mp3 | China |
+| 50首经典古典音乐 | https://lhttp-hw.qtfm.cn/live/5022308/64k.mp3 | China |
 | KBS韩国国际广播电台 | https://api.xmgspace.me/api/kbs-stream/ | China |
-| Fm891线上音乐台 | https://lhttp.qtfm.cn/live/20500215/64k.mp3 | China |
+| 听云相声台 | https://m.tyradio.uk/tyxs.mp3 | China |
 | Českého Impulsu | http://icecast6.play.cz/cesky-impuls.mp3 | Czechia |
 | Impuls Ráááádio | http://icecast5.play.cz/impuls128.mp3 | Czechia |
 | DR P1 | http://live-icy.gss.dr.dk:8000/A/A03H.mp3 | Denmark |
@@ -38,19 +36,18 @@
 | Rire et Chansons | https://cdn.nrjaudio.fm/audio1/fr/30401/mp3_128.mp3?origine=fluxradios | France |
 | Chérie FM France | https://cdn.nrjaudio.fm/audio1/fr/30201/mp3_128.mp3?origine=fluxradios | France |
 | Nostalgie France | https://cdn.nrjaudio.fm/audio1/fr/30601/mp3_128.mp3?origine=fluxradios | France |
-| RFI-Afrique | http://live02.rfi.fr/rfiafrique-96k.mp3 | France |
-| RBC Radio | https://stream.zeno.fm/d4rif79rklpuv | Iceland |
+| RFI Afrique | http://live02.rfi.fr/rfiafrique-64.mp3 | France |
 | AR RADIO | https://free.rcast.net/200660 | India |
+| Ilayaraja Radio | https://psrlive2.listenon.in/ir?ah=0e81749e37789e5fb8c290926ce87e3f | India |
+| AIR KODAI FM | https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8 | India |
+| Akashvani Visakhapatnam | https://radio.wavespb.com/live/8362d532bd498fd0/8362d532bd498fd0.m3u8 | India |
 | AIR Kolhapur | https://air.pc.cdn.bitgravity.com/air/live/pbaudio063/playlist.m3u8 | India |
-| FM Gold Mumbai | https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio007/hlspbaudio007_Auto.m3u8 | India |
-| 50s 60s RETRO HITS | https://stream.zeno.fm/pxzwykxbluitv | Italy |
-| # 100 NU-DISCO CENTRAL RADIO | https://stream.zeno.fm/jqhhzffjynbuv | Italy |
+| Mettaswara Koplo | https://mettaswara.com:8700//koplo | Indonesia |
 | SOUND UP STATION NFRS | https://stream2.rcast.net/70945 | Japan |
 | Latvijas Radio 2 | http://lr2mp1.latvijasradio.lv:8002/;stream.mp3 | Latvia |
 | Latvijas Radio 3 Klasika | http://lr3mp0.latvijasradio.lv:8004/;stream.mp3 | Latvia |
 | Radio Aswat | http://broadcast.ice.infomaniak.ch/aswat-high.mp3?.mp3 | Morocco |
-| Qmusic | https://icecast-qmusicnl-cdp.triple-it.nl/Qmusic_nl_live.mp3 | Netherlands |
-| QMUSIC NEDERLAND | https://stream.qmusic.nl/qmusic/mp3 | Netherlands |
+| Aswat FM | https://broadcast.ice.infomaniak.ch/aswat-high.mp3 | Morocco |
 | The Edge | http://icecast.mediaworks.co.nz:8000/theedge | New Zealand |
 | ZM | http://radionetwork-iheart-ice.streamguys1.com/zmalt | New Zealand |
 | The Hits | http://radionetwork-iheart-ice.streamguys1.com/hitsak2 | New Zealand |
@@ -72,9 +69,8 @@
 | Energy FM 106.7 | http://ph-icecast.eradioportal.com:8000/energyfm_manila | Philippines |
 | Anty Radio | https://an.cdn.eurozet.pl/ant-web.mp3?t=1713710188361 | Poland |
 | Polskie Radio 24 | http://stream3.polskieradio.pl:8080/;.mp3 | Poland |
+| Mega Hits | https://20133.live.streamtheworld.com/MEGA_HITS_SC | Portugal |
 | Cidade FM | https://mcrscast.mcr.iol.pt/cidadefm | Portugal |
-| Radio Freedom FM | https://freedomice.streamakaci.com/freedom.mp3 | Reunion |
-| Wave Anime Radio | https://channel_3.waveani.fun/stream | Russia |
 | Radio Nacional de España | http://rne.rtveradio.cires21.com/rne.mp3 | Spain |
 | La Raza Network Bandas | http://rock2.norsanmedia.com:8000/banda.m3u | Spain |
 | La Raza Charleston | http://rock2.norsanmedia.com:8000/charleston.m3u | Spain |
@@ -84,23 +80,22 @@
 | WGSP Latina 102.3 FM - North Carolina | http://rock2.norsanmedia.com:8000/wgsp.m3u | Spain |
 | WOLS La Raza 106.1 FM - North Carolina | http://rock2.norsanmedia.com:8000/wols.m3u | Spain |
 | ROCK FM | https://rockfm-cope-rrcast.flumotion.com/cope/rockfm-low.mp3 | Spain |
+| Los 40 classic | https://22543.live.streamtheworld.com/LOS40_CLASSIC.mp3 | Spain |
 | Bandit Rock | http://fm02-ice.stream.khz.se/fm02_mp3 | Sweden |
 | Top Two | http://icecast.radiotop.ch/toptwo_128 | Switzerland |
 | Energy Zürich (NRJ) | http://broadcast.infomaniak.ch/energyzuerich-high.mp3 | Switzerland |
-| SBS Power FM | https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTU3Nzg0MTEsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjFlYmI1OWU4LTc0NzAtNDRjZC1iM2M5LTNhZTY2ZWM2MzRkYiIsImlhdCI6MTc5NTczNTIxMX0.TRpopKQtkN1DK5iu0Qb_OrPM5JdF-XHxXPkWVOyHWGY | The Republic Of Korea |
-| MBC FM for you | https://minimw.imbc.com/dmfm/_definst_/mfm.stream/playlist.m3u8?_lsu_sa_=6DA1061F43B93C94B249450033112245C5F038351102E23B3DB0DAaD4604324616a023E03752174810BD305178bC415A4888F006F206EE5FE74B3C0B22136384B9DEA4C92723422F11964D5616501D192CC8CA6F060FD3F337286660891F0FE076BE6164D9DB618A0CCB4CB8218139CA | The Republic Of Korea |
-| MBC FM | https://minisw.imbc.com/dsfm/_definst_/sfm.stream/playlist.m3u8?_lsu_sa_=6D214F1AB3B937B4464655943BC1E840B5E13B45D4087229330032aE26CA3636C9a9C34834A2504DE05B33E151bE51B213B77F9FE26B279AB804A464475E9C92804C7BBCC4941D71EAAF8323309BFEDF247DAD862661548BD0BA2082A11AC1A06EFAFA0A98EE2762FCDE77E681910FA8 | The Republic Of Korea |
-| MBC 올댓뮤직 | https://minicw.imbc.com/dchm/_definst_/chm.stream/playlist.m3u8?_lsu_sa_=66B1811F53753B24534245FF3DD1AB4A95E530E55901C2A63570A8a5A64230F618a4D3973512674B906F3F31BEb5F1095323DF82D44DEF55DB6DD939BAFE078A8EB39105EC002CD8C085053E4BF063CF70A6E8904715EA30846121B9FB740BF3A09509B3AD627CC4C7EC542C3E9CDC8C | The Republic Of Korea |
-| SBS Love FM | https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTU3NzI1MzksInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiNTdmMGM0NDUtYjE0ZC00ZDg0LTg5ZWMtNGQ1M2Q1MWY2NTZlIiwiaWF0IjoxNzk1NzI5MzM5fQ.A4ei2tKVL8QSYYzRL4gbJVkO5XpMEVMJcuvFw9hFG2o | The Republic Of Korea |
+| Radio Red Phuket | https://stream.chiliradio.app/radiored | Thailand |
+| ThaiRadio 96.5 thinking | https://live-org-01-cdn.mcot.net/radiocdn_edge/fm965.stream_aac/chunklist.m3u8 | Thailand |
+| MBC FM4U | https://minimw.imbc.com/dmfm/_definst_/mfm.stream/playlist.m3u8?_lsu_sa_=64E1C21953E73B14E54195D138E16243851D37E59B04C2193F6065a416AC34A676a103753C525A4230753F11DCb6C1A5DC36038C9C5DC6A0750C5B07D990724BA1DA9BDDC67D25A1B77EA63C83EDA4E480F5E6E7AC64A8C6EFA35394B83C93A5F0EFF95F18107D70BEBBB14977AC173D | The Republic Of Korea |
 | Virgin Radio Türkiye | http://18463.live.streamtheworld.com/VIRGIN_RADIO_SC | Türkiye |
 | Number1 FM | http://sh.mncdn.com:8092 | Türkiye |
 | PowerFM | http://powerturk.listenpowerapp.com/powerturk/mpeg/icecast.audio | Türkiye |
 | Azadi Fm | https://amed.ozelip.com/8040/ | Türkiye |
-| Radyo Spor | http://46.20.4.5:8170/ | Türkiye |
 | Air3 Radio | https://streams.radio.co/s7863dad8e/listen | United Kingdom |
 | Ultra106 | https://panel.ultra106.co.uk:8000/radio.UHD | United Kingdom |
 | Shockwaves Radio | https://vh-azura01.radio.volthosting.co.uk/listen/shockwaves_radio/radio.mp3 | United Kingdom |
 | La Caliente 96.9 | https://live.wostreaming.net/direct/agmedia28-kebtfmmp3-ibc3 | United States |
+| Energy 95.3 | http://3.91.100.110/alphacorporate-kllyfmmp3-ibc4 | United States |
 | The Groove 99.3 | https://live.wostreaming.net/direct/alphacorporate-kkbbfmmp3-ibc4 | United States |
 | HOT 94.1 FM | https://live.wostreaming.net/direct/agmedia28-kisvfmmp3-ibc3 | United States |
 | KGEO 101.1 FM ESPN Bakersfield | https://live.wostreaming.net/direct/agmedia28-kgeoammp3-ibc3 | United States |
@@ -208,7 +203,7 @@
 | RFC Alternative Hits #2 | http://rfcmedia.streamguys1.com/alternativehitspremium.mp3 | United States |
 | RFC Alternative Hits #3 | http://rfcmedia.streamguys1.com/sraltrockhits.mp3 | United States |
 | WAME Legends 550 AM | http://crystalout.surfernetwork.com:8001/WAME-AM_MP3 | United States |
-| .977 Country | http://24293.live.streamtheworld.com/977_COUNTRY_SC | United States |
 | Hard Rock Radio FM | http://67.249.184.45:8015/ | United States |
+| Megarock Radio 320k | https://stream3.megarockradio.net:80/ | United States |
 | Chilltrax | http://server1.chilltrax.com:9000/ | United States |
 | Soft Classic Rock Radio | http://64.71.133.122:8000/ | United States |
